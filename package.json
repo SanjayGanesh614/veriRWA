@@ -1,0 +1,20 @@
+{
+  "name": "verirwa",
+  "version": "1.0.0",
+  "description": "Verifiable AI RWA Tokenization Platform on 0G",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run frontend\" \"npm run backend\"",
+    "frontend": "cd frontend && npm start",
+    "backend": "cd backend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "deploy": "cd contracts && npx hardhat deploy --network 0g-mainnet",
+    "test": "cd contracts && npx hardhat test"
+  },
+  "keywords": ["RWA", "AI", "0G", "DeFi", "tokenization", "blockchain"],
+  "author": "VeriRWA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
